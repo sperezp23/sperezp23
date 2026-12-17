@@ -7,26 +7,24 @@
 ## Sobre mí
 
 - 🌱 Actualmente estoy aprendiendo y explorando nuevas tecnologías.
-- 💼 Trabajo como [tu posición actual] en [tu empresa].
+- 💼 Trabajo como Programador Jr en el grupo de investigación RAC.
 - 💬 Estoy siempre dispuesto a aprender y colaborar en proyectos interesantes.
-- 📫 Puedes contactarme en [tu correo electrónico] para cualquier consulta o colaboración.
+- 📫 Puedes contactarme en sperezp23@gmail.com para cualquier consulta o colaboración.
 
 ## Tecnologías
 
 Aquí hay algunas de las tecnologías con las que trabajo:
 
-- 💻 Lenguajes de programación: [Lista de lenguajes que dominas]
-- 🌐 Desarrollo web: [Frameworks, herramientas, etc.]
-- 📱 Desarrollo móvil: [Plataformas, frameworks, etc.]
-- 🛠️ Herramientas y utilidades: [IDEs, control de versiones, etc.]
+- 💻 Lenguajes de programación: Python C#, C, Matlab, Octave, Processing.
+- 🛠️ Herramientas y utilidades: Herramientas ofimaticas, Latex.
 
 ## Proyectos Destacados
 
 Aquí hay una lista de algunos de mis proyectos destacados:
 
-- [Proyecto 1](enlace al proyecto)
-- [Proyecto 2](enlace al proyecto)
-- [Proyecto 3](enlace al proyecto)
+- [Analizador de cometas](https://github.com/sperezp23/Analizador_de_cometas)
+- [Analizador de galaxias](https://github.com/sperezp23/Analizador_de_Galaxias)
+- [Logica de programación con python](https://github.com/sperezp23/Logica_de_programacion_con_Python)
 
 ¡No dudes en explorar mi repositorio para ver más!
 
